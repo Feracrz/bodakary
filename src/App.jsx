@@ -180,45 +180,60 @@ const openInvitation = async () => {
             </p>
           </section>
 
-          <section className="event-section">
-            <div className="event-decoration">✦</div>
+         
+<section className="event-section">
+  <div className="event-decoration">✦</div>
 
-            <span className="eyebrow">EL GRAN DÍA</span>
-            <h2 className="script section-title">
-              Celebremos juntos
-            </h2>
+  <span className="eyebrow">EL GRAN DÍA</span>
 
-            <div className="date-card">
-              <span>DOMINGO</span>
-              <strong>14</strong>
-              <span>FEBRERO · 2027</span>
-            </div>
+  <h2 className="script section-title">
+    Celebremos juntos
+  </h2>
 
-            <div className="event-details">
-              <div className="detail">
-                <CalendarDays />
-                <h3>Fecha</h3>
-                <p>14 de febrero de 2027</p>
-              </div>
+  <div className="date-card">
+    <span>DOMINGO</span>
+    <strong>14</strong>
+    <span>FEBRERO · 2027</span>
+  </div>
 
-              <div className="detail">
-                <Clock />
-                <h3>Hora</h3>
-                <p>3:00 de la tarde</p>
-              </div>
+  <div className="event-details">
 
-              <div className="detail">
-                <MapPin />
-                <h3>Lugar</h3>
-                <p>Jardín Salón de Toluca</p>
-              </div>
-            </div>
+    <div className="detail">
+      <CalendarDays />
+      <h3>Fecha</h3>
+      <p>14 de febrero de 2027</p>
+    </div>
 
-            <p className="event-note">
-              Será un honor contar con tu presencia
-              en uno de los días más importantes de nuestras vidas.
-            </p>
-          </section>
+    <div className="detail">
+      <Clock />
+      <h3>Hora</h3>
+      <p>5:00 de la tarde</p>
+    </div>
+
+    <div className="detail">
+      <MapPin />
+      <h3>Lugar</h3>
+      <p>Jardín Krystal</p>
+    </div>
+
+  </div>
+
+  <a
+    href="https://www.google.com/maps/dir//Jard%C3%ADn+de+Eventos+Krystal,+C.+2+23,+Ejidal,+55700+San+Francisco+Coacalco,+M%C3%A9x./@20.2289455,-98.5611149,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x85d1f5d18b474b33:0x3f556727b364de30!2m2!1d-99.113294!2d19.628148?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="location-button"
+  >
+    <MapPin size={18} />
+    CÓMO LLEGAR
+  </a>
+
+  <p className="event-note">
+    Será un honor contar con tu presencia
+    en uno de los días más importantes de nuestras vidas.
+  </p>
+</section>
+
 
           <section className="dress-section">
             <span className="eyebrow dark">DRESS CODE</span>
@@ -235,7 +250,10 @@ const openInvitation = async () => {
             <div className="dress-divider"></div>
 
             <p className="dress-special">
-              Para las damas: vestido formal largo Negro.
+              Para las damas y niñas: vestido formal largo Negro.
+            </p>
+            <p className="dress-special">
+              Para los caballeros y niños: traje formal negro camisa negra y moño o corbata blanca.
             </p>
 
             <div className="dress-colors">
@@ -244,22 +262,34 @@ const openInvitation = async () => {
             </div>
           </section>
 
-          <section className="godparents-section">
-            <span className="eyebrow">CON EL AMOR DE NUESTRA FAMILIA</span>
-            <Gift size={32} className="gift-icon" />
+          
+<section className="godparents-section">
 
-            <h2 className="script section-title">
-              Nuestros padrinos
-            </h2>
+  <span className="eyebrow">
+    CON EL AMOR DE NUESTRA FAMILIA
+  </span>
 
-            <p className="godparents">
-              Nuestros hijos
-            </p>
+  <div className="godparents-photo">
+    <img
+      src="/foto%204.jpeg"
+      alt="Nuestros hijos, nuestros padrinos"
+    />
+  </div>
 
-            <span className="small-caption">
-              EL AMOR QUE NOS UNE ES EL REGALO MÁS GRANDE
-            </span>
-          </section>
+  <h2 className="script section-title">
+    Nuestros padrinos
+  </h2>
+
+  <p className="godparents">
+    Nuestros hijos
+  </p>
+
+  <span className="small-caption">
+    EL AMOR QUE NOS UNE ES EL REGALO MÁS GRANDE
+  </span>
+
+</section>
+
 
           <section className="gifts-section">
   <span className="eyebrow">UN DETALLE DE AMOR</span>

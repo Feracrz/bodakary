@@ -78,8 +78,8 @@ const audioRef = useRef(null);
 
   const whatsapp = (type) => {
     const message = type === "confirm"
-      ? "¡Hola! Confirmo con mucho gusto mi asistencia a la boda de Gorge Alejandro y Nancy Karyna, el 14 de febrero de 2027. ❤️"
-      : "¡Hola! Lamento informar que no podré asistir a la boda de Gorge Alejandro y Nancy Karyna, el 14 de febrero de 2027.";
+      ? "¡Hola! Confirmo con mucho gusto mi asistencia a la boda de Gorge Alejandro y Nancy Karina, el 14 de febrero de 2027. ❤️"
+      : "¡Hola! Lamento informar que no podré asistir a la boda de Gorge Alejandro y Nancy Karina, el 14 de febrero de 2027.";
 
     window.open(
       `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,
@@ -174,7 +174,7 @@ const openInvitation = async () => {
               <h1 className="script hero-names">
                 Gorge Alejandro
                 <span>&</span>
-                Nancy Karyna
+                Nancy Karina
               </h1>
 
               <div className="gold-line"></div>

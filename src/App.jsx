@@ -7,9 +7,57 @@ import "./App.css";
 
 const phone = "5215549387621";
 
+
 const weddingDate = new Date(2027, 1, 14, 15, 0);
 const confirmDate = new Date(2026, 0, 12);
 const cancelDate = new Date(2027, 0, 10, 23, 59, 59);
+
+
+
+function FallingHearts() {
+  const [hearts, setHearts] = useState([]);
+
+  useEffect(() => {
+    const createHearts = () => {
+      const newHeart = {
+        id: Date.now() + Math.random(),
+        left: Math.random() * 100,
+        size: Math.random() * 16 + 12,
+        duration: Math.random() * 7 + 8,
+        delay: Math.random() * 2,
+        color: Math.random() > 0.5 ? "red" : "gold",
+        drift: Math.random() * 120 - 60,
+      };
+
+      setHearts((previous) => [...previous.slice(-24), newHeart]);
+    };
+
+    const interval = setInterval(createHearts, 650);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  return (
+    <div className="falling-hearts" aria-hidden="true">
+      {hearts.map((heart) => (
+        <span
+          key={heart.id}
+          className={`falling-heart ${heart.color}`}
+          style={{
+            left: `${heart.left}%`,
+            fontSize: `${heart.size}px`,
+            animationDuration: `${heart.duration}s`,
+            animationDelay: `${heart.delay}s`,
+            "--drift": `${heart.drift}px`,
+          }}
+        >
+          ♥
+        </span>
+      ))}
+    </div>
+  );
+}
+
 
 function App() {
   const [opened, setOpened] = useState(false);
@@ -116,6 +164,7 @@ const openInvitation = async () => {
         </section>
       ) : (
         <div className="invitation-page">
+           <FallingHearts />
           <header className="hero">
             <div className="hero-overlay"></div>
 

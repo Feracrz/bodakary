@@ -1063,3 +1063,70 @@ button {
   object-fit: cover;
   display: block;
 }
+
+/* CORAZONES ROJOS Y DORADOS CAYENDO */
+.falling-hearts {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.falling-heart {
+  position: absolute;
+  top: -40px;
+  opacity: 0;
+  animation-name: fallingHeart;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.2));
+  will-change: transform, opacity;
+}
+
+.falling-heart.red {
+  color: #c62838;
+  text-shadow: 0 0 8px rgba(198, 40, 56, 0.4);
+}
+
+.falling-heart.gold {
+  color: #d4af37;
+  text-shadow: 0 0 9px rgba(212, 175, 55, 0.5);
+}
+
+@keyframes fallingHeart {
+  0% {
+    transform: translate3d(0, -5vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.85;
+  }
+
+  50% {
+    transform: translate3d(
+      calc(var(--drift) * 0.5),
+      50vh,
+      0
+    ) rotate(180deg);
+    opacity: 0.75;
+  }
+
+  90% {
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: translate3d(var(--drift), 110vh, 0) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .falling-hearts {
+    display: none;
+  }
+}

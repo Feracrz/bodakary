@@ -284,6 +284,34 @@ const openInvitation = async () => {
 </section>
 
 
+
+
+<section className="mass-section">
+  <span className="eyebrow dark">CEREMONIA RELIGIOSA</span>
+
+  <h2 className="script section-title">
+    Acompáñanos a la misa
+  </h2>
+
+  <p className="mass-message">
+    Para quienes gusten acompañarnos a la misa religiosa
+    que se llevará a cabo en Toluca, con mucho gusto
+    les compartiremos la ubicación.
+  </p>
+
+  <a
+    href="https://wa.me/5215549387621?text=Hola,%20me%20gustar%C3%ADa%20acompa%C3%B1arlos%20a%20la%20misa%20religiosa.%20%C2%BFPodr%C3%ADan%20compartirme%20la%20ubicaci%C3%B3n%3F"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="mass-button"
+  >
+    <MapPin size={18} />
+    SOLICITAR UBICACIÓN
+  </a>
+</section>
+
+
+
           <section className="dress-section">
             <span className="eyebrow dark">DRESS CODE</span>
             <h2 className="script section-title">Una noche elegante</h2>

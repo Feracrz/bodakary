@@ -151,11 +151,11 @@ const openInvitation = async () => {
             <h1>Estás invitado a nuestra boda</h1>
 
             <button
-              className="open-button"
-              onClick={() => setOpened(true)}
-            >
-              ABRIR INVITACIÓN <Sparkles size={16} />
-            </button>
+  className="open-button"
+  onClick={openInvitation}
+>
+  ABRIR INVITACIÓN <Sparkles size={16} />
+</button>
 
             <span className="bottom-caption">
               UNA HISTORIA DE AMOR · UN DÍA PARA RECORDAR
